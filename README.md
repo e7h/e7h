@@ -1,1 +1,1 @@
-**Just chill.**
+**Just chill**
